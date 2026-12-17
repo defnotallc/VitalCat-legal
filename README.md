@@ -16,6 +16,6 @@ Legal documents and support information for the **VitalCat** iOS app by Definite
 
 ## Contact
 
-Email: defnota.official@gmail.com  
+Email: cat@defnota.com  
 Company: Definitely Not A LLC  
 © 2027 Definitely Not A LLC. All rights reserved.

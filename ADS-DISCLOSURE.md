@@ -65,4 +65,4 @@ You may remove all advertisements permanently by purchasing the **"Remove Ads"**
 ## Contact
 
 For questions about our advertising practices:  
-**Email:** defnota.official@gmail.com
+**Email:** cat@defnota.com

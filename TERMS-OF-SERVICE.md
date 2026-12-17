@@ -55,4 +55,4 @@ We reserve the right to modify these Terms at any time. Changes will be effectiv
 ## 8. Contact
 
 **Definitely Not A LLC**  
-Email: defnota.official@gmail.com
+Email: cat@defnota.com

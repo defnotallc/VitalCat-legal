@@ -2,7 +2,7 @@
 
 **App:** VitalCat — Cat Health & Lifestyle Companion  
 **Developer:** Definitely Not A LLC  
-**Contact:** defnota.official@gmail.com
+**Contact:** cat@defnota.com
 
 ---
 
@@ -34,13 +34,13 @@ From your cat's profile in My Cattery, tap the share icon to export health recor
 
 ### I found incorrect information. How do I report it?
 
-Please email us at defnota.official@gmail.com with the subject "VitalCat Data Issue" and describe what you found. We will investigate and update the App.
+Please email us at cat@defnota.com with the subject "VitalCat Data Issue" and describe what you found. We will investigate and update the App.
 
 ---
 
 ## Contact Support
 
-Email: **defnota.official@gmail.com**
+Email: **cat@defnota.com**
 
 Please include:
 - Your device model and iOS version

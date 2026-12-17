@@ -87,5 +87,5 @@ We may update this Privacy Policy from time to time. We will notify you of any c
 If you have questions about this Privacy Policy, please contact us:
 
 **Definitely Not A LLC**  
-Email: defnota.official@gmail.com  
+Email: cat@defnota.com  
 Support: https://github.com/defnotallc/VitalCat-legal/blob/main/SUPPORT.md
