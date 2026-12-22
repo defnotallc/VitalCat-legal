@@ -18,7 +18,7 @@ No. All breed information, food guides, vaccine data, and your cat's health reco
 
 ### Where is my cat's data stored?
 
-All data you enter is stored locally on your device only. If you have iCloud Backup enabled, your data may be included in your iCloud backup, which is managed entirely by Apple.
+VitalCat stores your records locally. When available, iCloud can sync cat profiles, vaccine records and bookmarks across your devices. Changes made offline may take time to appear. iCloud Backup is a separate service.
 
 ### How do I restore my purchase?
 

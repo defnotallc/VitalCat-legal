@@ -11,7 +11,7 @@ Legal documents and support information for the **VitalCat** iOS app by Definite
 
 ## App Links
 
-- [VitalCat on the App Store](#) *(coming soon)*
+- [VitalCat on the App Store](https://apps.apple.com/us/app/vitalcat/id6781070303)
 - [VitalCat GitHub Repository](https://github.com/defnotallc/VitalCat)
 
 ## Contact
